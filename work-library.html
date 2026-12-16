@@ -3,206 +3,115 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>為圖書館APP重新設計完善的借還書體驗 – Mindy Chang</title>
-<meta name="description" content="台北市立圖書館 APP 借還書體驗重新設計,UX 設計師 Mindy Chang 作品。">
+<title>迷路的借書證｜展品 03｜Mindy Chang 個展</title>
+<meta name="description" content="為圖書館 App 重新設計完善的借還書體驗">
+<meta property="og:title" content="迷路的借書證｜Mindy Chang 個展">
+<meta property="og:description" content="為圖書館 App 重新設計完善的借還書體驗">
+<meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900&family=Noto+Sans+TC:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
 <link rel="shortcut icon" href="assets/img/logo.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/logo.png">
-<link rel="stylesheet" href="assets/css/webflow.css">
-<link rel="stylesheet" href="assets/css/article.css">
+<link rel="stylesheet" href="assets/css/exhibition.css">
+<link rel="stylesheet" href="assets/css/case.css">
 </head>
-<body class="body">
+<body>
 
-<div data-collapse="medium" role="banner" class="navbar w-nav">
-  <header class="nav-container w-container">
-    <div class="div-block-18">
-      <a href="./" class="w-inline-block">
-        <img src="assets/img/logo.png" loading="lazy" alt="Mindy Chang" class="image-4">
-      </a>
-    </div>
-    <nav role="navigation" id="navMenu" class="nav-menu w-nav-menu">
-      <a href="./#projects-section" class="nav-link under-line w-nav-link">設計案例</a>
-      <a href="about.html" class="nav-link w-nav-link">關於我</a>
-    </nav>
-    <div class="menu-button-2 w-nav-button" aria-label="開啟選單" role="button" tabindex="0" aria-controls="navMenu" aria-haspopup="menu" aria-expanded="false">
-      <div class="w-icon-nav-menu"></div>
-    </div>
-  </header>
-</div>
-
-<section class="section">
-  <div class="w-layout-blockcontainer container-1200 w-container">
-    <div class="article-wrap">
-
-      <a href="./#projects-section" class="article-back">← 回作品集</a>
-
-      <h1 class="heading article-title">為圖書館APP重新設計完善的借還書體驗</h1>
-
-      <div class="article-meta">
-        <div class="article-meta-item">
-          <div class="project-tag label">專案期間</div>
-          <div class="project-tag">6 個月(2021.10–2022.03)</div>
-        </div>
-        <div class="article-meta-item">
-          <div class="project-tag label">我的角色</div>
-          <div class="project-tag">使用者體驗(UX)設計師</div>
-        </div>
-        <div class="article-meta-item">
-          <div class="project-tag label">執行項目</div>
-          <div class="project-tag">體驗優化、功能架構規劃、設計完稿</div>
-        </div>
-      </div>
-
-      <div class="article-section">
-        <h2 class="project-title">專案背景</h2>
-        <p class="body-content">臺北市立圖書館 App 於 2013 年發布,累計至 2021 年已超過半數讀者安裝,無可取代的便利性使它成為讀者們手機裡的標準配備。
-
-但隨著服務項目增加,缺乏資訊架構和階層分級的設計,導致在使用者體驗上存在許多問題。</p>
-      </div>
-
-      <div class="article-section">
-        <h2 class="project-title">目標</h2>
-        <p class="body-content"><strong>01｜提升產品可用性</strong><br>調整產品的功能架構,改善使用者體驗不佳之處,讓讀者能有效率地完成所需要的服務。</p>
-        <p class="body-content"><strong>02｜改善借還書體驗</strong><br>了解使用者的需求,解決借閱過程中的痛點,希望產品用起來更友善、更順手。</p>
-      </div>
-
-      <div class="article-section">
-        <h2 class="project-title">01. 發現問題</h2>
-
-        <p class="body-content"><strong>資料蒐集</strong><br>我蒐集 Google Play 商店及 App Store 的使用者評論,將問題與建議根據功能分類。從統計結果可看出:使用者在操作上常遇到困難,覺得用起來不順手。其中預約書籍與續借的功能也是許多人困擾的地方,其次則是查詢館藏時資訊不完整,影響借書體驗。</p>
-        <div class="article-image-placeholder">圖:APP 商店的使用者評論</div>
-
-        <p class="body-content"><strong>問卷調查</strong><br>此處應用了臺北市政府圖書館的調查,這是一份官方在 2018 年針對讀者使用產品的滿意度問卷。發現在使用者體驗相關的數據中,就有 31% 的用戶不熟悉操作介面。另外一項整體滿意度數據也顯示,滿意度較低的四個項目中有三項分別為:介面設計(3.69)、使用經驗(3.77)和操作方式(3.76)。反映原本的設計在易用性上有許多不足。</p>
-        <div class="article-image-placeholder">圖:使用者面臨的困難</div>
-
-        <p class="body-content"><strong>使用者訪談</strong><br>我實際請了人員測試借閱流程,設定 4 種不同情境的任務。進一步觀察使用者執行任務的過程,而使用者對於重複登入、沒有自動搜尋紀錄感到不便,且通常要花一些時間才能找到需要的功能。</p>
-        <div class="article-image-placeholder">圖:現行借閱流程測試</div>
-      </div>
-
-      <div class="article-section">
-        <h2 class="project-title">02. 定義問題</h2>
-
-        <p class="body-content"><strong>功能架構混亂</strong><br>原本的首頁展開所有功能,但太多選擇對於使用者來說等於沒有選擇。展開後的導航欄也有 10 個項目之多,必須左右滑動才能看見其他分頁,操作上很不順手。首頁缺乏有用的內容,其他功能沒有好的分層架構,導致無法在一開始就引導使用者迅速找到需要的功能。</p>
-        <div class="article-image-placeholder">圖:現行導航設計</div>
-
-        <p class="body-content"><strong>資訊顯示不清楚</strong><br>書籍卡片的資訊沒有好的視覺階層及邏輯架構,同一個資訊在不同頁面顯示之格式不一致,使用者產生認知負擔,無法快速得到想要的資訊。</p>
-        <div class="article-image-placeholder">圖:現行書籍資訊呈現</div>
-
-        <p class="body-content"><strong>缺乏適時的互動</strong><br>使用者常抱怨問題出現時畫面是一片空白,他們不確定系統正在執行或者已經發生錯誤。因為系統並沒有即時告知他們目前的狀態與解決方式,造成在使用流程上體驗不佳。</p>
-
-        <p class="body-content"><strong>在開始設計之前</strong><br>收先展開所有的功能,並根據先前階段使用者研究結果,重新規劃出合理的資訊架構圖(Sitemap),讓使用者可以在產品中快速找到自己想去的頁面。</p>
-        <div class="article-image-placeholder">圖:資訊架構圖(Sitemap)</div>
-
-        <p class="body-content"><strong>所做的更改:</strong></p>
-        <p class="body-content">📱 <strong>減少導航欄位</strong><br>原本展開的九個功能減少為五個主要項目,並在首頁加入有用的資訊,其中包含了個人書房、最新消息及閱讀存摺等個人化的功能,讓使用者在一開始就能關注到目前的借閱狀況。</p>
-        <p class="body-content">🚪 <strong>登出的正確位置</strong><br>原有的登出功能被放在行動借閱證及手機借書中,但考慮使用者在這兩種情況下,登出並非主要的行為。他們反而會在真的需要登出時因此找不到地方。我在個人書房與其他服務增加了登出位置,更加直覺且大幅減少不必要的操作流程。</p>
-        <p class="body-content">📝 <strong>歸納同性質的功能</strong><br>將具備查詢要素的電子資源與新進書籍都歸納到館藏查詢,因此當使用者想要找書或者探索新書時,都可以透過同一個頁面完成,對使用者來說更順手。</p>
-      </div>
-
-      <div class="article-section">
-        <h2 class="project-title">03. 設計過程</h2>
-
-        <p class="body-content"><strong>勾勒出草圖</strong><br>我在紙上勾勒出草圖,這可以快速地描繪出基礎構想,並且在過程中加深功能的規劃,探索具體的可行性。我會在這個步驟花費較多的時間,有越完整的初稿就能幫助我更有效率地完成後續的工作。</p>
-        <div class="article-image-placeholder">圖:設計草圖(一)</div>
-        <div class="article-image-placeholder">圖:設計草圖(二)</div>
-
-        <p class="body-content"><strong>低保真線框圖(Wireframe)</strong></p>
-        <div class="article-image-placeholder">圖:Wireframe</div>
-        <p class="body-content"><strong>所做的更改:</strong></p>
-        <ol class="article-list">
-          <li>首頁即可查看借閱狀態</li>
-          <li>借閱以外的功能統一放置在更多服務的頁面,並加以分類</li>
-          <li>導航列點擊借閱證與手機借書頁面即可開始借閱服務</li>
-          <li>彙整所有篩選條件到固定位置</li>
-        </ol>
-
-        <p class="body-content"><strong>設計系統(Design System)</strong></p>
-        <div class="article-image-placeholder">圖:Design System(一)</div>
-        <div class="article-image-placeholder">圖:Design System(二)</div>
-      </div>
-
-      <div class="article-section">
-        <h2 class="project-title">04. 設計成果</h2>
-
-        <p class="body-content"><strong>首頁能引導使用者並提供有用的資訊</strong><br>一直以來,首頁僅作為其他功能的入口,缺乏有用的資訊。因此在首頁主要顯示:借閱狀態、閱讀存摺,提供使用者常用之個人化資訊,並利用上、下方的導航欄將功能清楚地劃分,引導使用者快速找到想去的頁面,更符合使用者體驗。</p>
-        <div class="article-image-placeholder">圖:新版首頁</div>
-
-        <p class="body-content"><strong>流暢的搜尋與篩選</strong><br>以往如果使用者想對結果進行篩選,必須先放棄目前的結果,回到上一步重新設定篩選條件後再次搜尋,更糟的是如果再次查詢的結果還是不滿意,就要再重複一次這些複雜的操作流程。</p>
-        <ul class="article-list">
-          <li>因此我將所有篩選條件與排序功能彙整在結果頁面的上方,除了有預設的分類可以輕鬆點擊過濾外,也可以展開篩選功能看到全部條件,幫助使用者有效率地找到想看的書籍。</li>
-          <li>輸入時顯示最近搜尋紀錄,幫助使用者省去重複查詢的時間,以及新版的過場動畫讓使用者了解目前是正在執行的狀態,這些即時的反饋能帶來更佳的使用體驗。</li>
-        </ul>
-        <div class="article-image-placeholder">圖:搜尋與篩選流程 Prototype</div>
-
-        <p class="body-content"><strong>更簡潔、彈性的書籍資訊卡</strong><br>原本的書籍卡片存在排版凌亂、不相關資訊等問題,使用者不好閱讀也很難識別需要的內容。</p>
-        <div class="article-image-placeholder">圖:原有的書籍資訊卡</div>
-        <p class="body-content">重新設計的資訊卡統一了字體與格式,利用字體大小和顏色做出視覺層級,呈現內容的權重也根據使用者在不同情境的操作需求做出調整,整體更清楚好閱讀。</p>
-        <div class="article-image-placeholder">圖:重新設計的書籍資訊卡</div>
-        <p class="body-content">在不同頁面中的資訊呈現,會根據使用者的操作需求做出調整,而在視覺上仍保持一致的設計。以上圖為例,在已預約清單中,使用者需要被提醒取書館及預約進度,借閱中則是關心歸還日期、續借權益,並在首頁提供直接續借的功能,讓他們想續借時不必再經歷複雜的操作路徑,使用起來更方便。</p>
-
-        <p class="body-content"><strong>更清楚、豐富的書籍介紹</strong><br>當使用者進入到書籍介紹他必須快速的了解這本書是否符合他的需求,因此資訊需要被清楚的呈現並且有架構地排列。
-
-原有的排版在閱讀視線上較為凌亂,所有的資訊集中在上半部,新版設計則是將內容展開出更多空間,由上到下、由左至右的呈現更符合閱讀習慣,對使用者來說能更輕易的找到相關內容。</p>
-        <div class="article-image-placeholder">圖:書籍介紹頁面</div>
-        <p class="body-content">根據使用者回饋,能直接查看書籍的館藏更符合他們的需求,因此我利用頁面下方的空間作為查看館藏的功能,使用者可以瀏覽、搜尋或直接去到相關的館藏頁面。</p>
-
-        <p class="body-content"><strong>優化預約流程</strong><br>現在我們有了具備引導功能的首頁、流暢的館藏查詢,終於到了預約流程,這也是核心功能之一。預約是使用者在產品中要完成的階段性目標,這重要的一步必須盡可能的精簡,並在最後留下美好的使用體驗。
-
-我嘗試改善原有的介面,思考使用者可能會面臨的問題,操作上不順手會讓他們產生挫敗感,直接影響整體的使用感受。</p>
-        <div class="article-image-placeholder">圖:原有的預約畫面</div>
-        <p class="body-content">原有的設計中,進入預約的畫面卻找不到確認的按鈕,必須點擊選項後按鈕才會出現,這讓使用者不理解如何進到下一步。</p>
-        <div class="article-image-placeholder">圖:新版預約畫面</div>
-        <ul class="article-list">
-          <li>我將確認的按鈕固定在頁面下方,讓使用者能明白在這個頁面的最終操作將會是什麼,且在一開始提供預設的選項,只需要依序閱讀資訊後,點擊確認預約即可完成。</li>
-          <li>流程結束後,透過訊息來提醒使用者後續可操作的功能,在當下提供他們查看預約進度的選項讓體驗更完整。</li>
-        </ul>
-        <div class="article-image-placeholder">圖:預約流程 Prototype</div>
-
-        <p class="body-content"><strong>完整頁面展示</strong></p>
-        <div class="article-image-placeholder">圖:完整頁面展示</div>
-      </div>
-
-      <div class="article-section">
-        <h2 class="project-title">學習與心得</h2>
-        <p class="body-content">在這次重新設計的過程中,我學習到了兩件重要的事情:</p>
-
-        <p class="body-content"><strong>01｜前期研究之重要性</strong><br>若單純檢視介面操作的可用性,將其改善為符合使用者體驗規範的產品並不困難,但若要更進一步找到問題的核心,以及了解使用者需求,就必須訪問到真實的讀者們。
-
-由於這是我一人獨立製作的專案,在沒有預算投入的限制下,我盡可能地接觸到真實的數據,尤其是來自官方的二手研究資料都對我有相當大的幫助,也讓我在釐清問題及重新規劃產品架構時,有更深入地發展。</p>
-
-        <p class="body-content"><strong>02｜先驗證再做決策</strong><br>做決策給了我很大的挑戰,因為設計過程中會發展出許多的可能性,但卻無法收斂出一個令人滿意的結果。我也發現其實是缺乏了驗證的步驟,只有想辦法驗證自己的設計才能知道是否真的解決了問題。
-
-於是我逐步地檢視設計方案是否符合預期,對使用者來說哪些是有效的,哪些是無效的,並進一步做出取捨。</p>
-
-        <p class="body-content">謝謝觀看👋</p>
-      </div>
-
-    </div>
+<header class="site-header">
+  <div class="wrap">
+    <a href="index.html#works" class="text-link" style="text-decoration: none">← 回到 01 展品</a>
+    <p class="case-where">展品 03 · 迷路的借書證</p>
   </div>
-</section>
+  <div class="read-progress" data-progress aria-hidden="true"></div>
+</header>
 
-<section id="footer-section" class="footer-section">
-  <div class="w-layout-blockcontainer container-1206 w-container">
-    <div class="footer-content">
-      <div class="footer-item">
-        <div class="project-tag">透過</div>
-        <a href="mailto:mindychang.design@gmail.com" class="link">Email</a>
-        <div class="project-tag">與我聯繫</div>
-      </div>
-      <div class="footer-item">
-        <div class="project-tag">在</div>
-        <a href="https://www.instagram.com/mindychang.design?igsh=cjQ3aDkydGZ1bWV2&utm_source=qr" target="_blank" rel="noopener" class="link"><strong>Instagram</strong></a>
-        <div class="project-tag">或</div>
-        <a href="https://www.linkedin.com/in/mindy-chang-63418b190/?jobid=1234" target="_blank" rel="noopener" class="link"><strong>Linkedin</strong></a>
-        <div class="project-tag">追蹤我</div>
+<main>
+  <section class="room case-hero is-lit">
+    <div class="rail"></div>
+    <div class="beam" style="--x: 30%; --w: 760px"></div><div class="lamp" style="--x: 30%"></div>
+    <div class="wrap room-inner">
+      <div class="frame"><img src="assets/img/work-library.jpg" alt="台北市立圖書館 App 登入畫面"></div>
+      <div class="case-intro">
+        <p class="eyebrow">展品 03 · 台北市立圖書館</p>
+        <h1>迷路的借書證</h1>
+        <p class="case-sub">為圖書館 App 重新設計完善的借還書體驗</p>
+        <dl class="plaque case-meta">
+          <dt>專案期間</dt><dd>6 個月（2021.10–2022.03）</dd>
+          <dt>我的角色</dt><dd>使用者體驗（UX）設計師（個人專案）</dd>
+          <dt>執行項目</dt><dd>體驗優化、功能架構規劃、設計完稿</dd>
+        </dl>
       </div>
     </div>
-    <div class="project-tag copy-right">© <span id="year"></span> Mindy Chang</div>
-  </div>
-</section>
+  </section>
 
-<script src="assets/js/main.js"></script>
+  <section class="chapter">
+    <div class="wrap">
+      <div class="chapter-text">
+        <h2>一半的讀者，手機裡都有它</h2>
+        <p>臺北市立圖書館 App 在 2013 年上架，到 2021 年，已經有超過一半的讀者裝在手機裡。可是服務一項一項加上去，卻沒有人回頭整理架構，讀者越來越難找到自己要的東西。</p>
+        <p>官方 2018 年的問卷寫得很直白：31% 的用戶不熟悉操作介面；滿意度最低的四項裡，有三項是介面設計、操作方式和使用經驗。我把 Google Play 和 App Store 的評論逐條分類，最多人抱怨的是預約和續借，其次是查館藏時資訊不完整。</p>
+      </div>
+      <aside class="notes">
+        <div class="note"><b>31%</b><p>用戶表示不熟悉操作介面（官方 2018 年問卷）。</p></div>
+        <div class="note"><b>3.69</b><p>介面設計的滿意度，是所有項目中最低的。</p></div>
+      </aside>
+    </div>
+  <div class="room is-lit pull">
+    <div class="beam" style="--x: 70%; --r: 20deg; --w: 760px"></div><div class="lamp" style="--x: 70%; --r: 20deg; top: 0"></div>
+    <figure class="wrap room-inner">
+      <blockquote>「讀者要的，只是順手地找到書、借到書。」</blockquote>
+      <figcaption>這是我一個人獨立完成的專案，從 2021 年 10 月做到隔年 3 月。</figcaption>
+    </figure>
+  </div>
+  </section>
+
+  <section class="chapter alt">
+    <div class="wrap">
+      <div class="chapter-text">
+        <h2>先把迷宮的地圖畫出來</h2>
+        <p>我請人實際走一遍借書流程，設計了 4 種情境。看著他們重複登入、找不到搜尋紀錄、在功能之間來回翻找，問題慢慢有了形狀：首頁攤開所有功能，導航多到要左右滑；書籍資訊在每一頁長得都不一樣；出錯時畫面一片空白，沒人知道系統在做什麼。</p>
+        <p>動手畫畫面之前，我先重畫了一張 Sitemap。導航從 9 個減成 5 個；首頁放進個人書房、最新消息和閱讀存摺；登出不再藏在借閱證裡；找書和看新書收進同一個館藏查詢。接著從紙上的草圖、低保真線框稿，一路做到統一字體與元件的設計系統。</p>
+      </div>
+      <aside class="notes">
+        <div class="note"><b>9 → 5</b><p>導航項目精簡為五個主要功能。</p></div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="chapter">
+    <div class="wrap">
+      <div class="chapter-text">
+        <h2>打開就知道，書什麼時候該還</h2>
+        <p>新的首頁一打開就是借閱狀態和閱讀存摺，想續借直接在首頁按。找書時，篩選和排序固定在結果上方，輸入框會記得你最近搜過什麼，不必再退回上一步重來。書籍卡片統一了格式；預約頁的確認按鈕固定在最下方並預先選好選項，完成後還會提醒你去哪裡看進度。</p>
+        <p>這個專案沒有預算，也沒有團隊，最大的收穫反而來自限制：官方的二手資料讓我碰到問題的核心；而在眾多可能裡做取捨時，我學會先驗證，再決定。</p>
+      </div>
+      <aside class="notes">
+        <div class="note"><b>首頁續借</b><p>借閱中的書可以直接在首頁續借。</p></div>
+        <div class="note"><b>預約一步到位</b><p>確認按鈕固定在頁面下方，並提供預設選項。</p></div>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="case-footer">
+  <div class="wrap">
+    <a href="index.html#works" class="back">← 回到 01 展品</a>
+    <a href="work-qburger.html" class="next-work"><small>下一件展品</small><b>早餐不該排隊 →</b></a>
+  </div>
+  <div class="wrap case-copy">© Mindy Chang · <a href="mailto:mindychang.design@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/mindy-chang-63418b190/" target="_blank" rel="noopener">LinkedIn</a></div>
+</footer>
+
+<script>
+(function () {
+  var bar = document.querySelector('[data-progress]');
+  function update() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+</script>
 </body>
 </html>
