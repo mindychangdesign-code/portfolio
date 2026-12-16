@@ -5,12 +5,14 @@
 ## 結構
 
 ```
-index.html            首頁:個展版型「在邏輯與感官之間」(策展論述 / 展品輪播 / 年表 / 生活態度 / 參觀資訊)
+index.html            首頁:藝廊個展「在邏輯與感官之間」(入口 / 00 前言 / 01 展品 / 02 年表 / 03 生活態度 / 出口)
+work-*.html           三篇作品文章,以 STAR(情境 / 任務 / 行動 / 成果)編排
 about.html            關於我頁面(佔位版,見下方「待辦」)
 assets/css/webflow.css 從 Webflow 匯出的版面樣式(保留原始 class,未改名)
-assets/css/exhibition.css 首頁個展版型樣式(含手機版 RWD)
-assets/js/exhibition.js   首頁展品輪播:滑到展區才從第一件開始,每 3 秒換一幅,滑過暫停
-assets/js/main.js      其他頁面的行動選單開合、頁尾年份(取代原本的 jQuery + webflow.js)
+assets/css/exhibition.css 首頁與作品文章共用的藝廊樣式(燈軌、光錐、畫框、說明牌,含手機版 RWD)
+assets/css/case.css       作品文章的 STAR 版面
+assets/js/exhibition.js   首頁互動:走進展間才亮燈、館內指標「你在」、懸浮緊急出口、展品每 3 秒沿牆前進(滑過暫停)
+assets/js/main.js      關於我頁面的行動選單開合、頁尾年份(取代原本的 jQuery + webflow.js)
 assets/img/            網站圖片(logo、首頁大圖、三個作品縮圖),已壓縮成 JPEG/PNG
 ```
 
