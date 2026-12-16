@@ -10,7 +10,7 @@
 <meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
 <link rel="shortcut icon" href="assets/img/logo.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/logo.png">
 <link rel="stylesheet" href="assets/css/exhibition.css">
@@ -21,13 +21,9 @@
 <header class="site-header">
   <div class="wrap">
     <a href="index.html#works" class="text-link" style="text-decoration: none">← 回到 01 展品</a>
-    <nav class="nav star-nav" aria-label="STAR 導覽">
-      <a href="#s"><b>S</b>情境</a>
-      <a href="#t"><b>T</b>任務</a>
-      <a href="#a"><b>A</b>行動</a>
-      <a href="#r"><b>R</b>成果</a>
-    </nav>
+    <p class="case-where">展品 03 · 迷路的借書證</p>
   </div>
+  <div class="read-progress" data-progress aria-hidden="true"></div>
 </header>
 
 <main>
@@ -49,64 +45,51 @@
     </div>
   </section>
 
-  <section id="s" class="star">
+  <section class="chapter">
     <div class="wrap">
-      <div class="star-head"><p class="star-letter" aria-hidden="true">S</p><h2>情境 <small>Situation</small></h2></div>
-      <div class="star-body">
-        <p class="star-lead">臺北市立圖書館 App 於 2013 年發布，到 2021 年已有超過半數讀者安裝。但隨著服務越加越多，缺乏資訊架構與層級，使用體驗出現許多問題。</p>
-        <div class="cards">
-          <div class="card top"><h3>31% 不熟悉操作介面</h3><p>官方 2018 年的滿意度問卷中，近三成用戶表示不熟悉操作介面。</p></div>
-          <div class="card top"><h3>滿意度最低的三項</h3><p>介面設計 3.69、操作方式 3.76、使用經驗 3.77，都跟易用性有關。</p></div>
-          <div class="card top"><h3>找不到、用不順</h3><p>商店評論最常抱怨預約與續借難用，查詢館藏時資訊也不完整。</p></div>
-        </div>
+      <div class="chapter-text">
+        <h2>一半的讀者，手機裡都有它</h2>
+        <p>臺北市立圖書館 App 在 2013 年上架，到 2021 年，已經有超過一半的讀者裝在手機裡。可是服務一項一項加上去，卻沒有人回頭整理架構，讀者越來越難找到自己要的東西。</p>
+        <p>官方 2018 年的問卷寫得很直白：31% 的用戶不熟悉操作介面；滿意度最低的四項裡，有三項是介面設計、操作方式和使用經驗。我把 Google Play 和 App Store 的評論逐條分類，最多人抱怨的是預約和續借，其次是查館藏時資訊不完整。</p>
       </div>
+      <aside class="notes">
+        <div class="note"><b>31%</b><p>用戶表示不熟悉操作介面（官方 2018 年問卷）。</p></div>
+        <div class="note"><b>3.69</b><p>介面設計的滿意度，是所有項目中最低的。</p></div>
+      </aside>
+    </div>
+  <div class="room is-lit pull">
+    <div class="beam" style="--x: 70%; --r: 20deg; --w: 760px"></div><div class="lamp" style="--x: 70%; --r: 20deg; top: 0"></div>
+    <figure class="wrap room-inner">
+      <blockquote>「讀者要的，只是順手地找到書、借到書。」</blockquote>
+      <figcaption>這是我一個人獨立完成的專案，從 2021 年 10 月做到隔年 3 月。</figcaption>
+    </figure>
+  </div>
+  </section>
+
+  <section class="chapter alt">
+    <div class="wrap">
+      <div class="chapter-text">
+        <h2>先把迷宮的地圖畫出來</h2>
+        <p>我請人實際走一遍借書流程，設計了 4 種情境。看著他們重複登入、找不到搜尋紀錄、在功能之間來回翻找，問題慢慢有了形狀：首頁攤開所有功能，導航多到要左右滑；書籍資訊在每一頁長得都不一樣；出錯時畫面一片空白，沒人知道系統在做什麼。</p>
+        <p>動手畫畫面之前，我先重畫了一張 Sitemap。導航從 9 個減成 5 個；首頁放進個人書房、最新消息和閱讀存摺；登出不再藏在借閱證裡；找書和看新書收進同一個館藏查詢。接著從紙上的草圖、低保真線框稿，一路做到統一字體與元件的設計系統。</p>
+      </div>
+      <aside class="notes">
+        <div class="note"><b>9 → 5</b><p>導航項目精簡為五個主要功能。</p></div>
+      </aside>
     </div>
   </section>
 
-  <section id="t" class="star lit room is-lit">
-    <div class="beam" style="--x: 74%; --r: 22deg; --w: 760px"></div><div class="lamp" style="--x: 74%; --r: 22deg; top: 0"></div>
+  <section class="chapter">
     <div class="wrap">
-      <div class="star-head"><p class="star-letter" aria-hidden="true">T</p><h2>任務 <small>Task</small></h2></div>
-      <div class="star-body">
-        <p class="question-label">核心問題</p>
-        <p class="question">如何讓讀者順手地找到書、借到書？</p>
-        <ol class="goals">
-          <li><b>01</b><span>提升產品可用性：調整功能架構，讓讀者有效率地完成需要的服務。</span></li>
-          <li><b>02</b><span>改善借還書體驗：解決借閱過程中的痛點，讓產品更友善、更順手。</span></li>
-        </ol>
+      <div class="chapter-text">
+        <h2>打開就知道，書什麼時候該還</h2>
+        <p>新的首頁一打開就是借閱狀態和閱讀存摺，想續借直接在首頁按。找書時，篩選和排序固定在結果上方，輸入框會記得你最近搜過什麼，不必再退回上一步重來。書籍卡片統一了格式；預約頁的確認按鈕固定在最下方並預先選好選項，完成後還會提醒你去哪裡看進度。</p>
+        <p>這個專案沒有預算，也沒有團隊，最大的收穫反而來自限制：官方的二手資料讓我碰到問題的核心；而在眾多可能裡做取捨時，我學會先驗證，再決定。</p>
       </div>
-    </div>
-  </section>
-
-  <section id="a" class="star">
-    <div class="wrap">
-      <div class="star-head"><p class="star-letter" aria-hidden="true">A</p><h2>行動 <small>Action</small></h2></div>
-      <div class="star-body">
-        <ol class="steps">
-          <li><small>STEP 01</small><h3>三種方式找問題</h3><p>分類 Google Play 與 App Store 的評論、引用官方問卷數據，並設定 4 種情境實測借閱流程，發現重複登入、沒有搜尋紀錄、找功能很花時間。</p></li>
-          <li><small>STEP 02</small><h3>定義三個核心問題</h3><p>功能架構混亂（導航多到要左右滑）、資訊顯示不清楚、缺乏即時的狀態回饋。</p></li>
-          <li><small>STEP 03</small><h3>重新規劃資訊架構</h3><p>畫出新的 Sitemap：導航從 9 項減為 5 項、首頁放入個人書房與閱讀存摺、把登出放回直覺的位置、把同性質的查詢功能歸到一起。</p></li>
-          <li><small>STEP 04</small><h3>草圖、線框到設計系統</h3><p>先在紙上畫草圖探索可行性，再做低保真線框稿，最後建立 Design System，統一字體、格式與元件。</p></li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <section id="r" class="star lit room is-lit">
-    <div class="beam" style="--x: 50%; --w: 760px"></div><div class="lamp" style="--x: 50%; top: 0"></div>
-    <div class="wrap">
-      <div class="star-head"><p class="star-letter" aria-hidden="true">R</p><h2>成果 <small>Result</small></h2></div>
-      <div class="star-body">
-        <div class="cards">
-          <div class="card"><p class="big">首頁會引路</p><p>一打開就看到借閱狀態與閱讀存摺，並可在首頁直接續借。</p></div>
-          <div class="card"><p class="big">找書不重來</p><p>篩選與排序固定在結果頁上方，輸入時顯示最近搜尋，不必退回上一步重設條件。</p></div>
-          <div class="card"><p class="big">預約一次到位</p><p>確認按鈕固定在頁面下方並提供預設選項，完成後提示可查看預約進度。</p></div>
-        </div>
-        <div class="next-box">
-          <p class="question-label">學到的事</p>
-          <p>前期研究決定了能不能碰到問題的核心；沒有預算時，官方的二手資料幫了大忙。設計會長出許多可能，唯有一步步驗證，才知道哪些真的解決了問題、該如何取捨。</p>
-        </div>
-      </div>
+      <aside class="notes">
+        <div class="note"><b>首頁續借</b><p>借閱中的書可以直接在首頁續借。</p></div>
+        <div class="note"><b>預約一步到位</b><p>確認按鈕固定在頁面下方，並提供預設選項。</p></div>
+      </aside>
     </div>
   </section>
 </main>
@@ -119,5 +102,16 @@
   <div class="wrap case-copy">© Mindy Chang · <a href="mailto:mindychang.design@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/mindy-chang-63418b190/" target="_blank" rel="noopener">LinkedIn</a></div>
 </footer>
 
+<script>
+(function () {
+  var bar = document.querySelector('[data-progress]');
+  function update() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+</script>
 </body>
 </html>

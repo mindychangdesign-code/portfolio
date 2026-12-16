@@ -10,7 +10,7 @@
 <meta property="og:type" content="article">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700;900&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@500;700&display=swap" rel="stylesheet">
 <link rel="shortcut icon" href="assets/img/logo.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/img/logo.png">
 <link rel="stylesheet" href="assets/css/exhibition.css">
@@ -21,13 +21,9 @@
 <header class="site-header">
   <div class="wrap">
     <a href="index.html#works" class="text-link" style="text-decoration: none">← 回到 01 展品</a>
-    <nav class="nav star-nav" aria-label="STAR 導覽">
-      <a href="#s"><b>S</b>情境</a>
-      <a href="#t"><b>T</b>任務</a>
-      <a href="#a"><b>A</b>行動</a>
-      <a href="#r"><b>R</b>成果</a>
-    </nav>
+    <p class="case-where">展品 02 · 垃圾會記仇</p>
   </div>
+  <div class="read-progress" data-progress aria-hidden="true"></div>
 </header>
 
 <main>
@@ -49,64 +45,52 @@
     </div>
   </section>
 
-  <section id="s" class="star">
+  <section class="chapter">
     <div class="wrap">
-      <div class="star-head"><p class="star-letter" aria-hidden="true">S</p><h2>情境 <small>Situation</small></h2></div>
-      <div class="star-body">
-        <p class="star-lead">2020–22 年間，疫情讓塑膠袋與一次性餐具的用量大幅增加。大眾雖然越來越重視永續，但在日常生活中實踐環保，仍然有許多困境。</p>
-        <div class="cards">
-          <div class="card top"><h3>回收很麻煩</h3><p>回收物要先整理才能丟，覺得麻煩的人乾脆就不回收。</p></div>
-          <div class="card top"><h3>做了也沒感覺</h3><p>受訪者對回收缺乏動力，希望付出能得到具體的回饋。</p></div>
-          <div class="card top"><h3>過程很無趣</h3><p>現有的回收過程相對無趣，很難養成長期習慣。</p></div>
-        </div>
+      <div class="chapter-text">
+        <h2>疫情那兩年，垃圾變多了</h2>
+        <p>2020 到 2022 年，外帶成了日常，塑膠袋和一次性餐具的用量跟著暴增。大家都知道永續很重要，真正要動手時，卻總有理由放下。</p>
+        <p>在 Unblock 第一屆設計競賽的 14 天裡，我和第 37 組的隊友想從最日常的環保行為切入，我負責使用者訪談、設計發想和線框稿。我們先用 KJ 法把各自的觀察貼滿牆，收斂成四個方向，最後選定在臺灣最普遍、也最基礎的資源回收。</p>
+        <p>我們訪談了 5 位 25 到 35 歲的青壯年。他們不是不想回收，而是回收物得先整理才能丟，太麻煩；做了也感覺不到什麼回報；整個過程又很無聊。</p>
       </div>
+      <aside class="notes">
+        <div class="note"><b>5 位</b><p>受訪者，25–35 歲，聊他們平常怎麼回收、怎麼想。</p></div>
+      </aside>
+    </div>
+  <div class="room is-lit pull">
+    <div class="beam" style="--x: 70%; --r: 20deg; --w: 760px"></div><div class="lamp" style="--x: 70%; --r: 20deg; top: 0"></div>
+    <figure class="wrap room-inner">
+      <blockquote>「如果回收有回報，而且很好玩呢？」</blockquote>
+      <figcaption>我們用 HMW 把三個痛點翻成三個問題，這是它們共同指向的地方。</figcaption>
+    </figure>
+  </div>
+  </section>
+
+  <section class="chapter alt">
+    <div class="wrap">
+      <div class="chapter-text">
+        <h2>於是，我們讓垃圾變成鬼</h2>
+        <p>我們借用遊戲化八角理論裡的社會影響力、使命與成就，替產品寫了一個世界觀：沒被好好回收的垃圾，在掩埋與焚化中累積成「垃圾鬼的怨念」，開始騷擾人類。玩家只有靠真實的回收行動累積能量球，才能淨化它們。</p>
+        <p>故事落到 App 裡，變成三個功能：拍一下，AI 就告訴你這是哪一類、回收價值多少；回收點地圖幫你找到附近能丟的地方，順手維護點位還能換貢獻值；每一次記錄下來的回收，都會變成打擊垃圾鬼的能量球。</p>
+      </div>
+      <aside class="notes">
+        <div class="note"><b>三大功能</b><p>AI 辨識分類、回收點地圖、能量球遊戲。</p></div>
+      </aside>
     </div>
   </section>
 
-  <section id="t" class="star lit room is-lit">
-    <div class="beam" style="--x: 74%; --r: 22deg; --w: 760px"></div><div class="lamp" style="--x: 74%; --r: 22deg; top: 0"></div>
+  <section class="chapter">
     <div class="wrap">
-      <div class="star-head"><p class="star-letter" aria-hidden="true">T</p><h2>任務 <small>Task</small></h2></div>
-      <div class="star-body">
-        <p class="question-label">核心問題</p>
-        <p class="question">如何讓資源回收變得有動力、有回饋，而且有趣？</p>
-        <ol class="goals">
-          <li><b>01</b><span>在 14 天的競賽期間，和團隊從研究到線框稿完成一個 App 概念。</span></li>
-          <li><b>02</b><span>我負責使用者訪談、設計發想與 Wireframe。</span></li>
-        </ol>
+      <div class="chapter-text">
+        <h2>三個人，替我們找出三個破綻</h2>
+        <p>線框稿完成後，我們請 3 位 20 到 30 歲的受測者做一對一的認知走查。記錄回收物，三個人都輕鬆完成；用地圖找回收點，有一位覺得自己還沒做完，因為畫面沒有給出明確的下一步；進入遊戲也都順利，卻沒有人看得出遊戲跟回收有什麼關係。</p>
+        <p>我們據此調整了首頁的資訊架構、補上過程中的反饋和 Call-to-action、替換讓人得想一下的 Icon，也重新設計了遊戲的回饋機制和風格。</p>
+        <p>作品最後順利完賽，帶回一張參賽證書和導師、評審們的寶貴意見。十四天很短，卻讓我們重新思考：在永續這件事上，設計還能推人一把。</p>
       </div>
-    </div>
-  </section>
-
-  <section id="a" class="star">
-    <div class="wrap">
-      <div class="star-head"><p class="star-letter" aria-hidden="true">A</p><h2>行動 <small>Action</small></h2></div>
-      <div class="star-body">
-        <ol class="steps">
-          <li><small>STEP 01</small><h3>收斂研究方向</h3><p>用 KJ 法整理大家對環保現況的想法，歸納出四個方向：降低環保門檻、提升環保知能、針對問題提出解方、培養環保習慣。</p></li>
-          <li><small>STEP 02</small><h3>訪談與人物誌</h3><p>訪談 5 位 25–35 歲的青壯年，了解他們的回收行為與想法，整理成人物誌，並用 HMW 定義出三個解決方向。</p></li>
-          <li><small>STEP 03</small><h3>用遊戲化創造動力</h3><p>結合八角理論中的社會影響力、使命與成就，設定世界觀：沒被回收的垃圾累積成「垃圾鬼的怨念」，玩家要靠實際回收累積能量球去淨化它們。</p></li>
-          <li><small>STEP 04</small><h3>三大功能與走查</h3><p>設計 AI 辨識分類、回收點地圖、能量球遊戲三大功能，畫出故事版與線框稿，邀請 3 位 20–30 歲的受測者做一對一認知走查。</p></li>
-        </ol>
-      </div>
-    </div>
-  </section>
-
-  <section id="r" class="star lit room is-lit">
-    <div class="beam" style="--x: 50%; --w: 760px"></div><div class="lamp" style="--x: 50%; top: 0"></div>
-    <div class="wrap">
-      <div class="star-head"><p class="star-letter" aria-hidden="true">R</p><h2>成果 <small>Result</small></h2></div>
-      <div class="star-body">
-        <div class="cards">
-          <div class="card"><p class="big">3 / 3 完成</p><p>「掃描或手動紀錄回收物」，三位受測者都輕鬆完成。</p></div>
-          <div class="card"><p class="big">2 / 3 完成</p><p>「用地圖找回收點」，一位覺得沒完成，原因是缺少明確的 Call-to-action，於是補上互動反饋。</p></div>
-          <div class="card"><p class="big">三項優化</p><p>依走查結果調整首頁資訊架構、增加互動反饋、替換造成認知負荷的 Icon，並修改遊戲的回饋機制與風格。</p></div>
-        </div>
-        <div class="next-box">
-          <p class="question-label">收穫</p>
-          <p>完成參賽作品並取得參賽證書，也收穫導師與評審的寶貴意見。團隊另外規劃了四階段的商業策略，希望結合線上線下，發展兼具回饋與使命感的回收生態圈。</p>
-        </div>
-      </div>
+      <aside class="notes">
+        <div class="note"><b>3 / 3</b><p>受測者順利完成「記錄回收物」。</p></div>
+        <div class="note"><b>2 / 3</b><p>完成「用地圖找回收點」，因此補上明確的 Call-to-action。</p></div>
+      </aside>
     </div>
   </section>
 </main>
@@ -119,5 +103,16 @@
   <div class="wrap case-copy">© Mindy Chang · <a href="mailto:mindychang.design@gmail.com">Email</a> · <a href="https://www.linkedin.com/in/mindy-chang-63418b190/" target="_blank" rel="noopener">LinkedIn</a></div>
 </footer>
 
+<script>
+(function () {
+  var bar = document.querySelector('[data-progress]');
+  function update() {
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, window.scrollY / max) : 0) + ')';
+  }
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
+</script>
 </body>
 </html>
